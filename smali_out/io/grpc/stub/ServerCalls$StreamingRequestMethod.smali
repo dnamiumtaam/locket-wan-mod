@@ -1,0 +1,39 @@
+.class interface abstract Lio/grpc/stub/ServerCalls$StreamingRequestMethod;
+.super Ljava/lang/Object;
+.source "r8-map-id-ec6eb7ce2c03c16be6f1fd63e66142dbd710591b5cbb9681abe26d5b58e43baa"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/grpc/stub/ServerCalls;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "StreamingRequestMethod"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<ReqT:",
+        "Ljava/lang/Object;",
+        "RespT:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract invoke(Lio/grpc/stub/StreamObserver;)Lio/grpc/stub/StreamObserver;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/grpc/stub/StreamObserver<",
+            "TRespT;>;)",
+            "Lio/grpc/stub/StreamObserver<",
+            "TReqT;>;"
+        }
+    .end annotation
+.end method

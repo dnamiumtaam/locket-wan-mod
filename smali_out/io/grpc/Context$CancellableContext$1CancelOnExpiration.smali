@@ -1,0 +1,162 @@
+.class final Lio/grpc/Context$CancellableContext$1CancelOnExpiration;
+.super Ljava/lang/Object;
+.source "r8-map-id-ec6eb7ce2c03c16be6f1fd63e66142dbd710591b5cbb9681abe26d5b58e43baa"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/grpc/Context$CancellableContext;->setUpDeadlineCancellation(Lio/grpc/Deadline;Ljava/util/concurrent/ScheduledExecutorService;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x11
+    name = "CancelOnExpiration"
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lio/grpc/Context$CancellableContext;
+
+
+# direct methods
+.method public constructor <init>(Lio/grpc/Context$CancellableContext;)V
+    .registers 2
+
+    .line 1
+    iput-object p1, p0, Lio/grpc/Context$CancellableContext$1CancelOnExpiration;->this$0:Lio/grpc/Context$CancellableContext;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+.end method
+
+
+# virtual methods
+.method public run()V
+    .registers 4
+
+    .line 1
+    :try_start_0
+    iget-object p0, p0, Lio/grpc/Context$CancellableContext$1CancelOnExpiration;->this$0:Lio/grpc/Context$CancellableContext;
+
+    .line 2
+    .line 3
+    new-instance v0, Ljava/util/concurrent/TimeoutException;
+
+    .line 4
+    .line 5
+    const-string v1, "context timed out"
+
+    .line 6
+    .line 7
+    invoke-direct {v0, v1}, Ljava/util/concurrent/TimeoutException;-><init>(Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, v0}, Lio/grpc/Context$CancellableContext;->cancel(Ljava/lang/Throwable;)Z
+    :try_end_c
+    .catchall {:try_start_0 .. :try_end_c} :catchall_d
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :catchall_d
+    move-exception p0
+
+    .line 15
+    sget-object v0, Lio/grpc/Context;->log:Ljava/util/logging/Logger;
+
+    .line 16
+    .line 17
+    sget-object v1, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
+
+    .line 18
+    .line 19
+    const-string v2, "Cancel threw an exception, which should not happen"
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1, v2, p0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+.end method
